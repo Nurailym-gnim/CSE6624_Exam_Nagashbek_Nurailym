@@ -1,0 +1,88 @@
+:root {
+    --primary: hsl(346, 65%, 40%);
+    --accent: hsl(40, 64%, 57%);
+    --bg: #fff8f5;
+} 
+body{
+    background-color:hsl(0, 14%, 92%);
+}
+footer{
+    display: flex;
+    justify-content: center;
+
+}
+footer.watermark {
+    font-size: 1rem;
+    opacity: 0.85;
+    color:hsl(346, 66%, 30%)
+}
+
+.header{
+    background-color: hsl(346, 66%, 30%);
+    color: white;
+    padding:10px;
+    text-align: center;
+    border-radius: 40px;
+}
+
+.questions{
+    background-color: white;
+    width:1000px;
+    margin-left: 200px;
+    margin-top: 20px;
+    padding:20px 40px 40px 40px;
+    border-radius: 35px;
+}
+
+.question{
+    border-color: rgb(201, 135, 135);
+    border-width: 1px;
+    border-style: solid;
+    border-radius: 20px ;
+
+    margin:35px;
+    padding: 30px;
+    background-color: hsl(0, 47%, 88%);
+
+    h3 {
+        background-color: white;
+        padding:15px;
+        border-radius: 15px;
+        margin:15px 15px 40px 15px;
+    }
+    span{
+        display: flex;
+        justify-content: space-around;
+
+        label{
+            background-color: white;
+            padding:10px;
+            border-radius: 10px;
+        }
+    }
+}
+
+.result{
+    width:300px;
+    font-size: 20px;
+    margin:30px 320px 30px 320px;
+    background-color: rgb(201, 135, 135);
+    color:white;
+    border-radius: 20px;
+    padding:10px;
+    text-align: center;
+}
+.buttons{
+    display: flex;
+    justify-content: center;
+
+    button{
+        background-color: hsl(346, 66%, 30%);
+        color: white;
+        font-size: 20px;
+
+        border-radius: 10px;
+        padding:10px;
+        margin:0 70px 0 40px;
+    }
+}

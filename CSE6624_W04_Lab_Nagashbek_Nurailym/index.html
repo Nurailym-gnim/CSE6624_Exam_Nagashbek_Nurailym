@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Workshop registration W04</title>
+</head>
+<body>
+    <table border="1">
+        <thead>
+            <tr><th scope="col">Day</th><th scope="col">Time</th><th scope="col">Room</th>></tr>
+        </thead>
+        <tbody>
+            <tr><td>Monday</td><td>9am-4pm</td><td>324</td></tr>
+            <tr><td>Wednesday</td><td>12pm-5pm</td><td>543</td></tr>
+            <tr><td>Friday</td><td>11am-3pm</td><td>432</td></tr>
+        </tbody>
+    </table>
+    <form>
+        <fieldset>
+            <legend>Year of study</legend>
+            <label><input type="radio" name="year" value="1" required /> 1</label>
+            <label><input type="radio" name="year" value="2" /> 2</label>
+            <label><input type="radio" name="year" value="3" /> 3</label>
+        </fieldset>
+        <p>
+            <label for="track">Track</label>
+            <select id="track" name="track">
+                <option value="html">HTML</option>
+                <option value="css">CSS</option>
+                <option value="js">JavaScript</option>
+            </select>
+        </p>
+        <p>
+            <label><input type="checkbox" name="agree" required /> I agree to the club rules</label>
+        </p>
+        <button type="submit">Send</button>
+    </form>
+</body>
+</html>

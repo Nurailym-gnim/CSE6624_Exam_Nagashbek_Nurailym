@@ -1,0 +1,305 @@
+:root {
+    --primary: rgb(9, 71, 44);
+    --accent:  rgb(233, 212, 181);
+} 
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+body {
+  min-height: 100vh;
+  margin: 0;
+  background-image: url("images/join.png");
+  overflow-x: hidden;
+  position:relative;
+}
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  background-image: url("images/join.png");
+  background-size: cover;
+  background-position: center 35%;
+  background-repeat: no-repeat;
+}
+
+.head-row {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+  padding: 20px 16px;
+}
+.header{
+    background-color: rgb(9, 71, 44);  
+}
+.image{
+    width:70px;
+    height:auto;
+    top:25px;
+    left:430px;
+}
+.head{
+    color: rgb(233, 212, 181);
+    font-size: 45px;
+    padding:20px;
+    text-align: center;
+}
+
+.nav{
+    display:flex;
+    flex-wrap:nowrap;
+    justify-content: space-evenly;
+    background-color: rgb(233, 212, 181);
+    box-shadow: 0 6px 16px rgba(28, 70, 28, 0.64);
+   
+}
+nav a{
+    text-decoration:none;
+    font-size: 25px;
+    padding:18px 24px;
+    color: rgb(9, 71, 44);
+    flex:1 1 auto;
+}
+nav :hover{
+    background-color: rgb(37, 82, 62);
+    color:rgb(251, 245, 235);
+}
+h4{
+    font-size: 35px;
+    color:rgb(239, 221, 197);
+    background-color: rgb(9, 71, 44, 0.9);
+
+    width:min(90%, 300px);
+    min-height:100px;
+    margin-inline: auto;
+    margin-top:20px;
+
+    display:flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+
+    border-radius: 30px;
+    border-color:  rgb(224, 192, 144);
+    border-width: 1px;
+    border-style: solid;
+}
+.intro{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    margin-inline: auto;
+
+    width:min(95%, 600px);
+    height:50px;
+
+    background-color:  rgb(246, 228, 201, 0.90);
+    color:rgb(9, 71, 44);
+    font-size: 23px;
+
+    border-radius: 15px;
+    border-color:  rgb(224, 192, 144);
+    border-width: 1px;
+    border-style: solid;
+}
+
+form{
+    display:grid;
+    grid-template-columns: minmax(0, 1fr);
+    margin-inline:auto;
+    margin-top:50px;
+    width:min(95%, 850px);
+
+    background-color:rgba(29, 63, 48, 0.8) ;
+    border-radius: 30px;
+    border-style:dashed;
+    border-color: rgb(245, 237, 222, 0.6);
+    border-width:5px;
+}
+label{
+    color:antiquewhite;
+    padding:20px;
+    font-size:25px;
+}
+.inputs, select{
+    margin:7px 20px 24px 20px;
+    font-size: 20px;
+    padding:10px;
+    background-color: rgb(244, 232, 216, 0.9);
+    color:rgb(78, 52, 20);
+    width: calc(100% - 40px);
+    max-width: 100%;
+    border-radius:15px;
+    border-style:none;
+    box-shadow:0 6px 16px rgba(117, 134, 117, 0.64);
+}
+form article{
+    color:antiquewhite;
+    padding:20px 20px 0px 20px;
+    font-size:25px;
+}
+.age{
+    margin:0px;
+    display:grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+.bags{
+    display: grid;
+}
+.solid{
+    font-size: 30px;
+    color:rgb(229, 210, 185);
+}
+.buttons{
+    display:flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    button{
+        font-size: 25px;
+        padding:7px;
+        margin: 5px 0px 0px;
+        color:rgb(118, 75, 23);
+        background-color: antiquewhite;
+        border-radius: 15px;
+    }
+}
+#form-message{
+    margin-inline: auto;
+    color:rgb(245, 190, 190);
+    font-size: 20px;
+    border-radius: 15px;;
+
+}
+.bookings{
+    margin-inline: auto;
+    margin-top:50px;
+    width:min(94%, 1000px);
+    min-height: 300px;
+    background-color: rgb(104, 77, 43, 0.91);
+    border-radius: 35px;
+    box-shadow: 16px 16px 16px rgba(40, 29, 13, 0.65);
+    
+}
+.bookings article {
+        text-align:center;
+        font-size:30px;
+        color:beige;
+        padding:25px;
+}
+.booking-item{
+    background-color: blanchedalmond;
+    margin-inline: auto;
+    width:min(100%, 800px);
+    padding:15px;
+    margin-bottom: 30px;
+    display:grid;
+    border-radius: 30px;
+    button{
+        margin:10px;
+        padding:10px;
+        width:100px;
+        background-color: rgb(33, 79, 39);
+        color: bisque;
+        border-radius: 15px;
+    }
+}
+.no-booking{
+    color:aliceblue;
+    text-align: center;
+    font-size: 20px;
+    margin-top:60px;
+}
+
+.table{
+    background-color: rgb(235, 212, 178);
+    width:min(94%, 1300px);
+    margin-inline: auto;
+    margin-top:50px;
+    border-radius: 35px;
+    overflow-x: auto;
+    padding:12px;
+    table{
+        min-width:720px;
+        width:100%;
+    }
+
+    thead{
+        background-color: rgb(60, 46, 19);
+        color:rgb(241, 233, 223);
+    }
+    td, th{
+        border:solid 1px;
+        padding:25px;
+    }
+    td{
+        color:rgb(22, 85, 43);
+    }
+}
+
+footer{
+    margin-top:60px;
+    background-color:rgb(7, 52, 6) ;
+    color:blanchedalmond;
+    display: flex;
+    flex-wrap:wrap;
+    justify-content: space-between;
+    padding:10px;
+    div{
+        max-width:420px;
+        flex:1 1 240px;
+    }
+    h5 {
+        font-size:17px;
+        text-align: center;
+    }
+    p{
+        font-size: 13px;
+        text-align: center;
+    }
+}
+@media (max-width: 768px) {
+  .nav a {
+    padding: 14px 10px;
+  }
+
+  .age {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .buttons button {
+    flex: 1 1 140px;
+  }
+
+  footer > div {
+    flex: 1 1 100%;
+    max-width: 100%;
+  }
+}
+
+@media (max-width: 480px) {
+  .head-row {
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  .image {
+    width: 52px;
+  }
+
+  .nav a {
+    border-bottom: 1px solid rgba(9, 71, 44, 0.15);
+  }
+
+  .age {
+    grid-template-columns: 1fr;
+  }
+
+  form {
+    border-radius: 20px;
+    border-width: 3px;
+  }
+}

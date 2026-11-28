@@ -1,0 +1,49 @@
+
+div {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+:root {
+    --primary: hsl(346, 65%, 40%);
+    --accent: hsl(40, 70%, 45%);
+    --bg: #fff8f5;
+}
+
+nav {
+    background-color: var(--accent);
+    display: flex;
+    justify-content: space-between; 
+    align-items: center;
+    padding: 15px 20px;
+}
+.links a {
+    margin-left: 15px;
+    text-decoration: none;
+}
+
+.hero {
+    background-color: var(--primary);
+    color: var(--accent);
+    padding: 15px 20px;
+}
+.cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.section {
+    display: flex;
+    justify-content: space-around; 
+    padding: 20px;
+    gap: 15px;    
+    background-color: var(--accent);    
+    color: var(--primary);         
+}
+
+footer.watermark {
+    font-size: 0.75rem;
+    opacity: 0.85;
+}

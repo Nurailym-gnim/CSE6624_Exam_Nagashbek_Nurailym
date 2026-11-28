@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Alatau-Travel</title>
+    <link rel="stylesheet" href="events.css">
+    <script src="events.js" defer></script>
+</head>
+<body>
+    <header>
+        <div class="header">
+            <div class="head-row">
+                <img src="images/beige.png" class="image">
+                <div class="head">Alatau Weekend Hikes</div>
+            </div>
+            <nav class="nav">
+                <a href="home.html">Home</a>
+                <a href="about.html">Blog</a>
+                <a href="events.html">Events</a>
+                <a href="join.html">Join</a>
+            </nav>
+        </div>
+    </header>
+    <main>
+        <h4>Join our events that you like</h4>
+        <div class="controls">
+            <input 
+                type="text" 
+                id="searchInput" 
+                placeholder="Search location, age, bag, or keyword..." 
+                onkeyup="filterEvents()"/>
+
+            <select id="dayFilter" onchange="filterEvents()">
+                <option value="all">All Days</option>
+                <option value="saturday">Saturday</option>
+                <option value="sunday">Sunday</option>
+                <option value="monthly">Monthly</option>
+                <option value="custom">Your Own Journey</option>
+                <option value="6 months">Competitions (6 Months)</option>
+            </select>
+
+            <select id="ageFilter" onchange="filterEvents()">
+                <option value="all">All</option>
+                <option value="18+">18+</option>
+                <option value="18-25">18-25</option>
+                <option value="26-40">26-40</option>
+                <option value="41-55">41-55</option>
+                <option value="55+">55+</option>
+            </select>
+
+            <select id="difficultyFilter" onchange="filterEvents()">
+                <option value="all">All Difficulties</option>
+                <option value="easy">Easy</option>
+                <option value="moderate">Moderate</option>
+                <option value="hard">Hard / Very Hard</option>
+            </select>
+
+            <select id="sortSelect" onchange="sortEvents()">
+                <option value="default">Sort by: Default</option>
+                <option value="price-asc">Price: Low to High</option>
+                <option value="price-desc">Price: High to Low</option>
+                <option value="time-asc">Start Time: Earliest First</option>
+            </select>
+        </div>
+        <div id="events">
+            <div class="event-card" data-day="saturday" data-difficulty="easy" data-price="6000" data-time="08:00" data-age="18-25">
+                <h3>Kok-Zhailau Morning Meadow Walk</h3>
+                <p>A classic scenic walk through birch groves and open alpine meadows with panoramic views over Almaty. Ideal for first-timers and weekend relaxation.</p>
+                <p class="keywords">Saturday | 08:00 | 18-25 | With Bag / Own Bag | Easy | Kok-Zhailau | 6,000-9,500 ₸</p>
+            </div>
+            <div class="event-card" data-day="saturday" data-difficulty="easy" data-price="6000" data-time="09:00"  data-age="all">
+                <h3>Butakovka Waterfall & Birch Forest Trail</h3>
+                <p>Follow a shaded mountain stream through Tien Shan spruce and birch forests to the cascading Butakovka waterfall.</p>
+                <p class="keywords">Saturday | 09:00 | Family (All Ages) | With Bag / Own Bag | Easy | Butakovka Waterfall | 6,000-9,500 ₸</p>
+            </div>
+            <div class="event-card" data-day="saturday" data-difficulty="easy" data-price="9500" data-time="10:00" data-age="41-55">
+                <h3>Gorelnik Hot Springs & Eagle's Nest</h3>
+                <p>Explore the lower Gorelnik gorge, visit the mountain waterfall, and warm up by the natural thermal springs.</p>
+                <p class="keywords">Saturday | 10:00 | 55+ | With Bag | Easy | Gorelnik Gorge | 9,500 ₸</p>
+            </div>
+            <div class="event-card" data-day="saturday" data-difficulty="easy-moderate" data-price="6000" data-time="14:00" data-age="18-25">
+                <h3>Kim-Asar Gorge & Mountain Swings</h3>
+                <p>A fun uphill climb past forest clearings to the famous panoramic mountain swings overlooking the Small Almaty Gorge.</p>
+                <p class="keywords">Saturday | 14:00 | 18-25 | Own Bag | Easy-Moderate | Kim-Asar | 6,000 ₸</p>
+            </div>
+            <div class="event-card" data-day="sunday" data-difficulty="moderate" data-price="6500" data-time="08:30" data-age="26-40">
+                <h3>Terra Glade Picnic & Wildflower Trail</h3>
+                <p>A peaceful hike into a hidden forest meadow in Prokhodnoye Gorge, with time for a group picnic and outdoor games.</p>
+                <p class="keywords">Sunday | 08:30 | 26-40 | With Bag / Own Bag | Moderate | Terra Glade | 6,500-10,000 ₸</p>
+            </div>
+            <div class="event-card" data-day="sunday" data-difficulty="moderate" data-price="7000" data-time="06:30" data-age="18-25">
+                <h3>Three Brothers Ridge Sunrise Hike</h3>
+                <p>Start early from Kok-Zhailau and climb up to the dramatic rocky spires of the Three Brothers overlooking the city.</p>
+                <p class="keywords">Sunday | 06:30 | 18-25 | With Bag / Own Bag | Moderate | Three Brothers | 7,000-10,500 ₸</p>
+            </div>
+            <div class="event-card" data-day="sunday" data-difficulty="easy" data-price="9000" data-time="09:30" data-age="all">
+                <h3>Ayusai Waterfalls & Visitor Center Loop</h3>
+                <p>Walk past three scenic waterfalls in the Big Almaty Gorge along safe wooden bridges and forest paths.</p>
+                <p class="keywords">Sunday | 09:30 | Family (All Ages) | With Bag | Easy | Ayusai Gorge | 9,000 ₸</p>
+            </div>
+            <div class="event-card" data-day="sunday" data-difficulty="moderate" data-price="6500" data-time="08:00" data-age="41-55">
+                <h3>Serkebay Half-Day Horseshoe Trail</h3>
+                <p>A brisk, energizing ridge loop with wide valley views and picnic spots, designed for active adults.</p>
+                <p class="keywords">Sunday | 08:00 | 41-55 | Own Bag | Moderate | Serkebay | 6,500 ₸</p>
+            </div>
+
+            <div class="event-card" data-day="monthly" data-difficulty="moderate-hard" data-price="11000" data-time="07:00" data-age="26-40">
+                <h3>Furmanov Peak (3,053 m) Summit Climb</h3>
+                <p>Almaty's most iconic beginner summit—climb above the tree line to the famous ridge swing and panoramic peak.</p>
+                <p class="keywords">Monthly (1st Saturday) | 07:00 | 26-40 | With Bag / Own Bag | Moderate-Hard | Furmanov Peak | 11,000-15,500 ₸</p>
+            </div>
+            <div class="event-card" data-day="monthly" data-difficulty="moderate" data-price="15000" data-time="07:30" data-age="41-55">
+                <h3>Big Almaty Lake (BAO) & Pipeline Trail</h3>
+                <p>Trek through Big Almaty Gorge up to the turquoise alpine reservoir surrounded by 4,000-meter snow peaks.</p>
+                <p class="keywords">Monthly (2nd Saturday) | 07:30 | 41-55 | With Bag | Moderate | Big Almaty Lake | 15,000 ₸</p>
+            </div>
+            <div class="event-card" data-day="monthly" data-difficulty="hard" data-price="12000" data-time="06:03" data-age="26-40">
+                <h3>Bukreev Peak (3,010 m) Quiet Ridge</h3>
+                <p>A quieter, scenic climb named after legendary mountaineer Anatoli Bukreev, featuring views of the Talgar range.</p>
+                <p class="keywords">Monthly (3rd Sunday) | 06:30 | 26-40 | With Bag / Own Bag | Hard | Bukreev Peak | 12,000-16,500 ₸</p>
+            </div>
+            <div class="event-card" data-day="monthly" data-difficulty="hard" data-price="13000" data-time="06:00" data-age="18-25">
+                <h3>Titov Lake (3,300 m) High-Altitude Trek</h3>
+                <p>A full-day alpine expedition past moraines and rocky slopes to a secluded glacial lake high above Gorelnik.</p>
+                <p class="keywords">Monthly (Last Saturday) | 06:00 | 18-25 | With Bag / Own Bag | Hard | Titov Lake | 13,000-17,500 ₸</p>
+            </div>
+            <div class="event-card" data-day="monthly" data-difficulty="hard" data-price="16000" data-time="07:30" data-age="18+">
+                <h3>Bogdanovich Glacier & Shymbulak Pass</h3>
+                <p>Ride up toward Talgar Pass and hike across rocky alpine terrain right to the edge of an ancient mountain glacier..</p>
+                <p class="keywords">Monthly (Last Sunday) | 07:30 | 18+ | With Bag | Hard | Bogdanovich Glacier | 16,000 ₸</p>
+            </div>
+
+            <div class="event-card" data-day="custom day" data-difficulty="easy" data-price="18000" data-time="15:30" data-age="all">
+                <h3>Weekday Golden-Hour Sunset Hike</h3>
+                <p>Skip the weekend crowds—choose any weekday afternoon for a private sunset trek to Kok-Zhailau or Kim-Asar with hot mountain tea.</p>
+                <p class="keywords">Custom Day (Mon-Fri) | 15:30 | Family (All Ages) | With Bag / Own Bag | Easy | Kok-Zhailau / Kim-Asar | 18,000-22,500 ₸</p>
+            </div>
+            <div class="event-card" data-day="custom day" data-difficulty="easy" data-price="21000" data-time="10:00" data-age="all">
+                <h3>Private Family & Kids Nature Discovery</h3>
+                <p>Pick your own date and morning start time for a gentle forest walk in Alma-Arasan tailored to young kids or grandparents.</p>
+                <p class="keywords">Custom Day (Any) | 10:00 | Family (All Ages) | With Bag | Easy | Alma-Arasan | 21,000 ₸</p>
+            </div>
+            <div class="event-card" data-day="custom day" data-difficulty="very hard" data-price="20000" data-time="05:30" data-age="18+">
+                <h3>Custom Four-Peaks Challenge (Furmanov-Panorama-Bashuta-Shymbulak)</h3>
+                <p>Book a private certified guide on your chosen date to conquer four 3,000m+ peaks in a single epic ridge traverse.</p>
+                <p class="keywords">Custom Day (Any) | 05:30 | 18+ (Experienced) | Own Bag | Very Hard | Four Peaks / Panorama | 20,000 ₸</p>
+            </div>
+
+            <div class="event-card" data-day="6 months" data-difficulty="moderate-hard" data-price="14000" data-time="08:00" data-age="18+">
+                <h3>Spring Alatau Trail Sprint (12 km)</h3>
+                <p>Held every May—a fast-paced timed trail race from Medeu through Kim-Asar with checkpoints, race bibs, and age-category medals.</p>
+                <p class="keywords">Every 6 Months (May) | 08:00 | 18+ (Experienced) | Own Bag | Moderate-Hard | Medeu - Kim-Asar | 14,000 ₸</p>
+            </div>
+            <div class="event-card" data-day="6 months" data-difficulty="very hard" data-price="15000" data-time="07:00" data-age="18+">
+                <h3>Autumn Skyrunning Challenge (22 km)</h3>
+                <p>Held every October—our flagship mountain endurance race climbing past Kok-Zhailau toward Kumbel ridge with prizes for top finishers.</p>
+                <p class="keywords">Every 6 Months (October) | 07:00 | 18+ (Experienced) | With Bag / Own Bag | Very Hard | Kok-Zhailau - Kumbel | 15,000-19,000 ₸</p>
+            </div>
+        </div>
+    </main>
+    <footer>
+        <div>
+            <h5>Contact Information</h5>
+            <p>Phone / WhatsApp: +7 (727) 345-89-12</p>
+            <p>Email: info@alatau-travel.kz</p>
+            <p>Address: 142 Dostyk Avenue, Office 304, Medeu District, Almaty 050051, Kazakhstan</p>
+            <p>Meeting Point: Medeu Ice Rink Parking Lot (North Gate)</p>
+        </div>
+        <div>
+            <h5>Working Hours</h5>
+            <p>Mon-Fri (Support & Custom Bookings): 09:00 - 19:00</p>
+            <p>Sat-Sun (Trail Departures): 06:00 - 20:00</p>
+            <br>
+            <p>CSE6624 | [Nagashbek Nurailym] | [090422654742] | niche-[5]</p>
+        </div>
+        <div>
+            <h5>Social Media</h5>
+            <p>Instagram: @alatau.travel</p>
+            <p>Telegram Channel: @alatau_travel_kz</p>
+            <p>TikTok: @alatautravel</p>
+            <p>YouTube: Alatau-Travel Hikes</p>
+        </div>
+    </footer>
+</body>
+</html>

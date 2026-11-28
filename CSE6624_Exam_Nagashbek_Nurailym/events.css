@@ -1,0 +1,212 @@
+:root {
+    --primary: rgb(9, 71, 44);
+    --accent:  rgb(233, 212, 181);
+} 
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+body {
+  min-height: 100vh;
+  margin: 0;
+  background-image: url("images/events.png");
+  overflow-x: hidden;
+  position:relative;
+}
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  background-image: url("images/events.png");
+  background-size: cover;
+  background-position: center 35%;
+  background-repeat: no-repeat;
+}
+
+.head-row {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+  padding: 20px 16px;
+}
+.header{
+    background-color: rgb(9, 71, 44);
+}
+.image{
+    width:70px;
+    height:auto;
+    flex-shrink:0;
+    top:25px;
+    left:430px;
+}
+.head{
+    color: rgb(233, 212, 181);
+    font-size: 45px;
+    padding:20px;
+    text-align: center;
+}
+
+.nav{
+    display:flex;
+    flex-wrap:nowrap;
+    justify-content: space-evenly;
+    background-color: rgb(233, 212, 181);
+    box-shadow: 0 6px 16px rgba(28, 70, 28, 0.64);
+   
+}
+nav a{
+    text-decoration:none;
+    font-size: 25px;
+    padding:18px 24px;
+    flex: 1 1 auto;
+    color: rgb(9, 71, 44);
+}
+nav :hover{
+    background-color: rgb(37, 82, 62);
+    color:rgb(251, 245, 235);
+}
+h4{
+    font-size: 35px;
+    color:rgb(239, 221, 197);
+    background-color: rgb(9, 71, 44, 0.9);
+
+    width:min(90%, 500px);
+    min-height:100px;
+    margin-inline: auto;
+    margin-top:20px;
+
+    display:flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+
+    border-radius: 30px;
+    border-color:  rgb(208, 178, 134);
+    border-width: 1px;
+    border-style: solid;
+}
+.controls{
+    display:flex;
+    flex-wrap: wrap;
+    justify-content:space-between;
+    width:min(95%,1000px);
+    background-color: rgb(225, 205, 179);
+    padding:30px;
+    margin-inline:auto;
+    border-radius: 30px;
+    box-shadow:  0 6px 16px rgba(210, 189, 162, 0.64);
+    input, select{
+        font-size: 13px;;
+        background-color: rgb(129, 68, 21);
+        color:antiquewhite;
+        padding:8px;
+        border-radius: 7px;
+    }
+    input{
+        width:250px;
+    }
+}
+#events{
+    background-color: rgb(86, 53, 17, 0.8);
+    display:grid;
+    grid-template-columns: repeat(1, minmax(0, 1fr));
+    width: min(94%, 1200px);
+    margin-inline:auto;
+    margin-top:50px;
+    border-radius:30px;
+    border:dashed 3px beige;
+}
+.event-card{
+    background-color: antiquewhite;
+    margin:30px;
+    border-radius: 20px;
+}
+h3{
+    text-align: center;
+    font-size:25px;
+    color:rgb(31, 95, 45);
+}
+.event-card p{
+    text-align: center;
+    font-size:20px;
+    color:rgb(109, 77, 35);
+}
+.keywords{
+    color:black;
+    font-size:16px;
+}
+
+footer{
+    margin-top:60px;
+    background-color:rgb(7, 52, 6) ;
+    color:blanchedalmond;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    padding:10px;
+    div{
+        flex: 1 1 240px;
+        max-width: 420px;
+    }
+    h5 {
+        font-size:17px;
+        text-align: center;
+    }
+    p{
+        font-size: 13px;
+        text-align: center;
+    }
+}
+@media (max-width: 900px) {
+  #events {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 768px) {
+  .nav a {
+    padding: 14px 10px;
+  }
+
+  .controls {
+    padding: 16px;
+    border-radius: 20px;
+  }
+
+  .controls input,
+  .controls select {
+    flex: 1 1 100%;
+  }
+
+  #events {
+    padding: 16px;
+    margin-top: 28px;
+  }
+
+  .event-card {
+    padding: 16px;
+  }
+
+  footer > div {
+    flex: 1 1 100%;
+    max-width: 100%;
+  }
+}
+
+@media (max-width: 480px) {
+  .head-row {
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  .image {
+    width: 52px;
+  }
+
+  .nav a {
+    border-bottom: 1px solid rgba(9, 71, 44, 0.15);
+  }
+}

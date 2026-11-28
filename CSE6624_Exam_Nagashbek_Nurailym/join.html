@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Alatau-Travel</title>
+    <link rel="stylesheet" href="join.css">
+</head>
+<body>
+    <header>
+        <div class="header">
+            <div class="head-row">
+                <img src="images/beige.png" class="image">
+                <div class="head">Alatau Weekend Hikes</div>
+            </div>
+            <nav class="nav">
+                <a href="home.html">Home</a>
+                <a href="about.html">Blog</a>
+                <a href="events.html">Events</a>
+                <a href="join.html">Join</a>
+            </nav>
+        </div>
+    </header>
+    <main>
+        <h4>Wanna join?</h4>
+        <section class="intro">Fill out the form below to reserve your spot.</section>
+        <div>
+            <form>
+                <label for="name" class="solid">Full name</label>
+                <input type="text" id="name" name="name" class="inputs">
+
+                <label for="number" class="solid">Phone number</label>
+                <input type="tel" id="number" name="phone number" class="inputs">
+
+                <article class="solid">Age group</article>
+                <div class="age">
+                    <label>
+                        <input type="radio" name="ages" value="under 18">
+                        Under 18 (with adult)
+                    </label>
+                    <label>
+                        <input type="radio" name="ages" value="18-25">
+                        18-25
+                    </label>
+                    <label>
+                        <input type="radio" name="ages" value="26-40">
+                        26-40
+                    </label>
+                    <label>
+                        <input type="radio" name="ages" value="41-55">
+                        41-55
+                    </label>
+                    <label>
+                        <input type="radio" name="ages" value="55+">
+                        55+
+                    </label>
+                    <label>
+                        <input type="radio" name="ages" value="Family group">
+                        Family group
+                    </label>
+                </div>
+
+                <label for="event" class="solid">Select Event Type:</label>
+                <select id="event">
+                    <option>--select--</option>
+                    <option>Weekly Age-Group Hike (Every Weekend)</option>
+                    <option>Monthly Peak Expedition (Once a Month)</option>
+                    <option>Your Own Journey (Custom Date & Time)</option>
+                    <option>Semi-Annual Competition (Every 6 Months)</option>
+                </select>
+
+                <label for="date" class="solid">Date</label>
+                <input type="date" id="date" name="date" class="inputs">
+
+                <label for="time" class="solid">Time</label>
+                <input type="time" id="time" name="time" class="inputs">
+
+                <article class="solid">Gear Option:</article>
+                <div class="bags">
+                    <label>
+                        <input type="radio" name="bags" value="bag">
+                        All-Inclusive Alatau Bag (We provide backpack, poles, raincoat, water, snacks & first-aid) 
+                    </label>
+                    <label>
+                        <input type="radio" name="bags" value="no bag">
+                        Own Backpack Option (I will bring my own gear — discounted rate)
+                    </label>
+
+                    <label for="add" class="solid">Notes / Medical or Dietary Info:</label>
+                    <textarea id="add" name="addinf" class="inputs" rows="3"></textarea>
+                </div>
+                <div class="buttons">
+                    <button type="reset" id="reset">Reset</button>
+                    <button type="submit" id="book">Book</button>
+                </div>
+                <p id="form-message"></p>
+            </form>
+        </div>
+
+        <div class="bookings">
+            <article>Saved Bookings</article>
+            <div id="saved-bookings"></div>
+        </div>
+
+        <script src="join.js" defer></script>
+
+        <div class="table">
+            <table>
+                <thead class="th">
+                    <th>Event type</th>
+                    <th>Schedule</th>
+                    <th>Duration & Difficulty</th>
+                    <th>Age Groups</th>
+                    <th>Price (Own Backpack)</th>
+                    <th>Price (With Alatau All-Inclusive Bag)</th>
+                    <th>What's Included</th>
+                </thead>
+                <tr>
+                    <td>Every Weekend Hike</td>
+                    <td>Every Sat & Sun (08:00)</td>
+                    <td>4-6 hours / Easy-Moderate</td>
+                    <td>Divided into 18-25, 26-40, 41-55, 55+, Family</td>
+                    <td>6,000 ₸</td>
+                    <td>9,500 ₸</td>
+                    <td>Certified guide, transfer to trailhead, route insurance (+ packed bag if selected)</td>
+                </tr>
+                <tr>
+                    <td>Every Month Expedition</td>
+                    <td>Last Saturday of each month (06:30)</td>
+                    <td>8-10 hours / Moderate-Hard</td>
+                    <td>Divided by age & fitness level</td>
+                    <td>11,000 ₸</td>
+                    <td>15,500 ₸</td>
+                    <td>Lead + sweep guides, transfer, hot tea at summit, safety kit (+ packed bag if selected)</td>
+                </tr>
+                <tr>
+                    <td>Your Own Journey</td>
+                    <td>Any date & time you choose</td>
+                    <td>Flexible (3-10 hours) / Custom</td>
+                    <td>Private (1-15 people, any age)</td>
+                    <td>18,000 ₸ (per person, min. 2)</td>
+                    <td>22,500 ₸ (per person, min. 2)</td>
+                    <td>Personal guide, custom route & schedule, flexible stops (+ packed bag if selected)</td>
+                </tr>
+                <tr>
+                    <td>Alatau Competition</td>
+                    <td>Every 6 months (May & October)</td>
+                    <td>15 km / 25 km timed trail</td>
+                    <td>Age brackets (18-25, 25-40, 41-55, 55+)</td>
+                    <td>14,000 ₸</td>
+                    <td>18,000 ₸</td>
+                    <td>Race bib, timing chip, aid stations, finisher medal & prizes (+ race pack if selected)</td>
+                </tr>
+            </table>
+        </div>
+    </main>
+    <footer>
+        <div>
+            <h5>Contact Information</h5>
+            <p>Phone / WhatsApp: +7 (727) 345-89-12</p>
+            <p>Email: info@alatau-travel.kz</p>
+            <p>Address: 142 Dostyk Avenue, Office 304, Medeu District, Almaty 050051, Kazakhstan</p>
+            <p>Meeting Point: Medeu Ice Rink Parking Lot (North Gate)</p>
+        </div>
+        <div>
+            <h5>Working Hours</h5>
+            <p>Mon-Fri (Support & Custom Bookings): 09:00 - 19:00</p>
+            <p>Sat-Sun (Trail Departures): 06:00 - 20:00</p>
+            <br>
+            <p>CSE6624 | [Nagashbek Nurailym] | [090422654742] | niche-[5]</p>
+        </div>
+        <div>
+            <h5>Social Media</h5>
+            <p>Instagram: @alatau.travel</p>
+            <p>Telegram Channel: @alatau_travel_kz</p>
+            <p>TikTok: @alatautravel</p>
+            <p>YouTube: Alatau-Travel Hikes</p>
+        </div>
+    </footer>
+</body>
+</html>

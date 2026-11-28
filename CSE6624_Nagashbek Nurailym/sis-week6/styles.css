@@ -1,0 +1,64 @@
+:root {
+    --primary: hsl(346, 65%, 40%);
+    --accent: hsl(40, 64%, 57%);
+    --bg: #fff8f5;
+} 
+
+.button{
+    position: fixed;
+    right: 25%;
+    top: 10%;
+    width: 150px;
+    height: 100px;
+    background-color: var(--accent);
+    border-radius: 50px 50px 0 0;
+    border-style: solid;
+    border-width: 20px;
+}
+.base{
+    position: fixed;
+    right: 15%;
+    top:24.5%;
+    width:1000px;
+    height: 550px;
+    background-color: white;
+    border-radius: 100px 100px 100px 100px;
+    border-style: solid;
+    border-width: 20px;
+}
+.mid{
+    position: fixed;
+    right:16.3%;
+    top:53.5%;
+    width:1002px;
+    height: 330px;
+    background-color: hsla(346, 65%, 40%, 0.886);
+    border-radius: 0 0 80px 80px;
+}
+.out{
+    position: fixed;
+    right:42%;
+    top:35%;
+    width:400px;
+    height: 400px;
+    background-color: rgb(57, 57, 57);
+    border-radius: 215px 215px 215px 215px;
+    border-style: solid;
+    border-width: 20px;
+}
+.inner{
+    position: fixed;
+    right:49%;
+    top:47%;
+    width:200px;
+    height: 200px;
+    background-color: rgb(128, 128, 128);
+    border-radius: 210px 210px 210px 210px;
+    border-style: solid;
+    border-width: 20px;
+}
+
+footer.watermark {
+    font-size: 0.75rem;
+    opacity: 0.85;
+}
