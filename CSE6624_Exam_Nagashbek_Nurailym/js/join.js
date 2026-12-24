@@ -3,14 +3,11 @@ const messageEl = document.getElementById("form-message");
 const savedContainer = document.getElementById("saved-bookings");
 const STORAGE_KEY = "alatau_bookings";
 
-// Load saved bookings automatically when page opens
 document.addEventListener("DOMContentLoaded", showBookings);
 
-// 1. BOOK (SUBMIT) BUTTON -> Validate, save to localStorage, and display
 form.addEventListener("submit", function (e) {
-    e.preventDefault(); // Stops page reload
+    e.preventDefault(); 
 
-  // Read values using your exact IDs and radio names
     const fullName = document.getElementById("name").value.trim();
     const phone = document.getElementById("number").value.trim();
     const ageRadio = document.querySelector('input[name="ages"]:checked');
@@ -20,14 +17,12 @@ form.addEventListener("submit", function (e) {
     const bagRadio = document.querySelector('input[name="bags"]:checked');
     const notes = document.getElementById("add").value.trim();
 
-  // Basic check so empty bookings don't get saved
     if (!fullName || !phone || !ageRadio || eventType === "--select--" || !bagRadio) {
         messageEl.textContent = "Please fill out your name, phone, age group, event type, and gear option.";
         messageEl.style.color = "lightcoral";
         return;
     }
 
-  // Create booking object
     const newBooking = {
         fullName: fullName,
         phone: phone,
@@ -39,28 +34,22 @@ form.addEventListener("submit", function (e) {
         notes: notes || "None"
     };
 
-  // Get old bookings from localStorage, add new one, and save back
     const bookings = JSON.parse(localStorage.getItem(STORAGE_KEY)) || [];
     bookings.push(newBooking);
     localStorage.setItem(STORAGE_KEY, JSON.stringify(bookings));
 
-  // Show confirmation, reset form, and refresh saved list
     messageEl.textContent = `Booked! Saved reservation for ${fullName}.`;
     messageEl.style.color = "#1b4d3e";
     form.reset();
     showBookings();
 });
 
-// 2. RESET BUTTON -> Clears inputs and status message
 form.addEventListener("reset", function () {
     messageEl.textContent = "Form reset.";
     messageEl.style.color = "#555";
-    setTimeout(() => {
-        messageEl.textContent = "";
-    }, 2000);
+    messageEl.textContent = "";
 });
 
-// 3. DISPLAY SAVED DATA FROM LOCAL STORAGE
 function showBookings() {
     const bookings = JSON.parse(localStorage.getItem(STORAGE_KEY)) || [];
 
@@ -85,7 +74,7 @@ function showBookings() {
 }
 function deleteBooking(index) {
   const bookings = JSON.parse(localStorage.getItem(STORAGE_KEY)) || [];
-  bookings.splice(index, 1); // Remove 1 item at that position
-  localStorage.setItem(STORAGE_KEY, JSON.stringify(bookings)); // Update localStorage
-  showBookings(); // Re-render list immediately
+  bookings.splice(index, 1); 
+  localStorage.setItem(STORAGE_KEY, JSON.stringify(bookings)); 
+  showBookings(); 
 }

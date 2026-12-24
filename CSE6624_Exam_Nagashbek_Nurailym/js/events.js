@@ -17,14 +17,13 @@ function filterEvents() {
         const matchesDiff = selectedDiff === "all" || cardDiff.includes(selectedDiff);
 
         if (matchesSearch && matchesDay && matchesAge && matchesDiff) {
-            card.style.display = ""; // Show card
+            card.style.display = ""; 
         } else {
-            card.style.display = "none"; // Hide card
+            card.style.display = "none"; 
         }
     });
 }
 
-// Interactive Function 2: Sort Event Cards by Price or Start Time
 function sortEvents() {
   const container = document.getElementById("events");
   const cards = Array.from(container.querySelectorAll(".event-card"));

@@ -10,7 +10,7 @@
 body {
   min-height: 100vh;
   margin: 0;
-  background-image: url("images/join.png");
+  background-image: url("../images/join.png");
   overflow-x: hidden;
   position:relative;
 }
@@ -19,7 +19,7 @@ body::before {
   position: fixed;
   inset: 0;
   z-index: -1;
-  background-image: url("images/join.png");
+  background-image: url("../images/join.png");
   background-size: cover;
   background-position: center 35%;
   background-repeat: no-repeat;
@@ -60,14 +60,15 @@ nav a{
     text-decoration:none;
     font-size: 25px;
     padding:18px 24px;
-    color: rgb(9, 71, 44);
+    text-align: center;
+    color: #09472c;
     flex:1 1 auto;
 }
 nav :hover{
     background-color: rgb(37, 82, 62);
     color:rgb(251, 245, 235);
 }
-h4{
+h1{
     font-size: 35px;
     color:rgb(239, 221, 197);
     background-color: rgb(9, 71, 44, 0.9);
@@ -122,13 +123,13 @@ form{
 }
 label{
     color:antiquewhite;
-    padding:20px;
-    font-size:25px;
+    padding:15px;
+    font-size:15px;
 }
 .inputs, select{
-    margin:7px 20px 24px 20px;
-    font-size: 20px;
-    padding:10px;
+    margin:7px 20px 15px 20px;
+    font-size: 15px;
+    padding:5px;
     background-color: rgb(244, 232, 216, 0.9);
     color:rgb(78, 52, 20);
     width: calc(100% - 40px);
@@ -140,18 +141,18 @@ label{
 form article{
     color:antiquewhite;
     padding:20px 20px 0px 20px;
-    font-size:25px;
+    font-size:15px;
 }
 .age{
     margin:0px;
     display:grid;
-    grid-template-columns: repeat(3, minmax(0, 1fr));
+    grid-template-columns: repeat(6, minmax(0, 1fr));
 }
 .bags{
     display: grid;
 }
 .solid{
-    font-size: 30px;
+    font-size: 20px;
     color:rgb(229, 210, 185);
 }
 .buttons{
@@ -159,9 +160,9 @@ form article{
     flex-wrap: wrap;
     justify-content: space-around;
     button{
-        font-size: 25px;
-        padding:7px;
-        margin: 5px 0px 0px;
+        font-size: 16px;
+        padding:10px;
+        margin: 15px 0px 0px;
         color:rgb(118, 75, 23);
         background-color: antiquewhite;
         border-radius: 15px;
@@ -233,7 +234,7 @@ form article{
     }
     td, th{
         border:solid 1px;
-        padding:25px;
+        padding:15px;
     }
     td{
         color:rgb(22, 85, 43);
@@ -277,7 +278,13 @@ footer{
   footer > div {
     flex: 1 1 100%;
     max-width: 100%;
+    overflow-wrap: anywhere;
   }
+  td, th{
+        border:solid 1px;
+        padding:5px;
+    }
+  
 }
 
 @media (max-width: 480px) {
@@ -302,4 +309,8 @@ footer{
     border-radius: 20px;
     border-width: 3px;
   }
+  td, th{
+        border:solid 1px;
+        padding:5px;
+    }
 }
