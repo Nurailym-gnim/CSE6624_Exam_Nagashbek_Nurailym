@@ -122,7 +122,7 @@ h1{
     width: min(94%, 1400px);
     border-radius: 30px;
 }
-.cards, .cardss{
+.cards{
     background-color:rgba(250, 238, 217, 0.95);
     max-width:420px;
     min-height:280px;
@@ -131,7 +131,7 @@ h1{
     border-radius: 15px;
     box-shadow: 0 6px 16px rgba(0, 0, 0, 0.84);
 }
-.cards p, .cardss p{
+.cards p{
     color:rgb(33, 77, 63);
     font-size: 25px;
     padding:0px 15px 0  35px ;
@@ -141,12 +141,6 @@ h1{
     font-size: 16px;
     padding:0px 15px 0  35px ;
 }
-.cardss article{
-    color:rgb(56, 109, 93);
-    font-size: 16px;
-    padding:0px 15px 0  10px ;
-}
-
 footer{
     margin-top:60px;
     background-color:rgb(78, 52, 18) ;
@@ -156,8 +150,8 @@ footer{
     justify-content: space-between;
     padding:10px;
     div{
-        flex:1 1 240px;
-        max-width:420px;
+        flex: 1 1 240px;
+        max-width: 420px;
     }
     h5 {
         font-size:17px;
@@ -170,7 +164,7 @@ footer{
 }
 
 
-@media (max-width: 768px) {
+@media (max-width: 765px) {
   .nav a {
     padding: 12px 10px;
   }
@@ -181,8 +175,7 @@ footer{
   }
   footer > div {
     flex: 1 1 100%;
-    width: 100%;
-    margin: 0;
+    max-width: 100%;
   }
 }
 
@@ -191,9 +184,15 @@ footer{
     flex-direction: column;
     gap: 8px;
   }
-
-  
-
+  .image {
+    width: 52px;
+  }
+  .head{
+    font-size: 30px;
+  }
+  h1{
+    font-size:23px;
+  }
   .nav a {
     border-bottom: 1px solid rgba(9, 71, 44, 0.15);
   }

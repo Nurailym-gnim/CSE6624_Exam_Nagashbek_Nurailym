@@ -167,7 +167,7 @@ footer{
   }
 }
 
-@media (max-width: 768px) {
+@media (max-width: 765px) {
   .nav a {
     padding: 14px 10px;
   }
@@ -202,11 +202,27 @@ footer{
     flex-direction: column;
     gap: 8px;
   }
-
+  .head{
+    font-size: 30px;
+  }
   .image {
     width: 52px;
   }
-
+  h1{
+    font-size:23px;
+  }
+  h3{
+    font-size:16px;
+  }
+  .event-card p{
+    font-size:12px;
+  }
+  .keywords{
+    font-size:8px;
+  }
+  .event-card{
+    margin:15px;
+  }
   .nav a {
     border-bottom: 1px solid rgba(9, 71, 44, 0.15);
   }

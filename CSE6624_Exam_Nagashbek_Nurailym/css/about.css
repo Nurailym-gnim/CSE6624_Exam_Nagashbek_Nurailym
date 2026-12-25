@@ -183,7 +183,7 @@ footer{
 }
 
 /* Mobile (1 column) */
-@media (max-width: 768px) {
+@media (max-width: 765px) {
 
   .posts {
     grid-template-columns: 1fr;
@@ -210,11 +210,16 @@ footer{
   .image {
     width: 52px;
   }
-
+  .head{
+    font-size: 30px;
+  }
+  h1{
+    font-size:23px;
+  }
   .nav a {
     border-bottom: 1px solid rgba(9, 71, 44, 0.15);
   }
-
+  
   .post img {
     height: 170px;
   }

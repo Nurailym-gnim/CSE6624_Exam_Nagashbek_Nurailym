@@ -262,7 +262,7 @@ footer{
         text-align: center;
     }
 }
-@media (max-width: 768px) {
+@media (max-width: 765px) {
   .nav a {
     padding: 14px 10px;
   }
@@ -296,7 +296,9 @@ footer{
   .image {
     width: 52px;
   }
-
+  h1{
+    font-size:23px;
+  }
   .nav a {
     border-bottom: 1px solid rgba(9, 71, 44, 0.15);
   }
@@ -304,7 +306,9 @@ footer{
   .age {
     grid-template-columns: 1fr;
   }
-
+  .head{
+    font-size: 30px;
+  }
   form {
     border-radius: 20px;
     border-width: 3px;
