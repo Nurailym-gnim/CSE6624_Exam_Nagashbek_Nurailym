@@ -1,10 +1,9 @@
 # CSE6624 Exam Project
 Student: Nagashbek Nurailym
-ID: 090422654742
 Group: CSE6624
 Niche: 5 - Hiking - Weekend travel (Alatau)
 Seed: Hue=rgb(22, 81, 55), Accent=rgb(229, 215, 183)
-Watermark: CSE6624 | Nagashbek Nurailym | 090422654742 | niche-5
+Watermark: CSE6624 | Nagashbek Nurailym | niche-5
 
 ## How to run
 Open home.html via Live Server (or any static server).
